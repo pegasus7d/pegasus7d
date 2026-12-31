@@ -1,7 +1,9 @@
 # Debayan Biswas
 
 **Backend engineer specialized in AI systems and integrations.**  
-Software Engineer at [Cimba.ai](https://cimba.ai) · IIT Kharagpur '25 · Open to backend and AI engineering roles
+Software Engineer at [Cimba.ai](https://cimba.ai) · IIT Kharagpur '25
+
+Would love to chat about AI systems, backend and integrations.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A84FF?style=for-the-badge&logo=vercel&logoColor=white)](https://debayan.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/debayan-biswas)
